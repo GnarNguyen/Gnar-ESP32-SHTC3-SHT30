@@ -1,0 +1,12 @@
+# Bỏ qua file rác của Python
+__pycache__/
+*.pyc
+
+# Bỏ qua file chứa key bảo mật
+serviceAccountKey.json
+settings.json
+
+# Bỏ qua file ảo hóa môi trường
+venv/
+env/
+.vscode/
